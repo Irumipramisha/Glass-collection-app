@@ -482,3 +482,10 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+# .NET
+bin/
+obj/
+.vs/
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json

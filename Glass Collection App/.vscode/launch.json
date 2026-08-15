@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Frontend",
+      "request": "launch",
+      "type": "dart",
+      "program": "glass_collection_app/lib/main.dart"
+    },
+    {
+      "name": ".NET Backend",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder:GlassCollectionAPI}/bin/Debug/net9.0/GlassCollectionAPI.dll", 
+      "args": [],
+      "cwd": "${workspaceFolder:GlassCollectionAPI}"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Run Both (Frontend + Backend)",
+      "configurations": ["Flutter Frontend", ".NET Backend"]
+    }
+  ]
+}

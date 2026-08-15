@@ -1,0 +1,6 @@
+@GlassCollectionAPI_HostAddress = http://localhost:5065
+
+GET {{GlassCollectionAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
